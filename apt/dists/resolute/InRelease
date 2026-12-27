@@ -4,53 +4,53 @@ Hash: SHA512
 Origin: ArkaneSystems
 Label: WSL Transdebian
 Codename: resolute
-Date: Sun, 15 Nov 2026 04:50:00 UTC
+Date: Sun, 27 Dec 2026 19:23:29 UTC
 Architectures: amd64 arm64
 Components: main
 Description: WSL-specific packages hosted on the Arkane Systems github repository
 MD5Sum:
- f91fb08d306d962978d8247025caf65d 8495 main/binary-amd64/Packages
- 097e5dacaeba6424391337981373539f 2932 main/binary-amd64/Packages.gz
+ 9601df764be3ba2b97aa9b25880018df 8234 main/binary-amd64/Packages
+ a46e1ac7b608d8001b376c56c986fb63 2759 main/binary-amd64/Packages.gz
  a2f3caedb64cd6fb7d0cb5f6bed4df32 163 main/binary-amd64/Release
- 1e94eec3dc9115cc686cb2b3ec6bc039 3161 main/binary-arm64/Packages
- 8c462b8bb2afa63f31ec2c891e6f3b5a 1522 main/binary-arm64/Packages.gz
+ 90137cd5da15129fb8675ae1bf53cf07 2900 main/binary-arm64/Packages
+ bb3d311d56db1aed60f9eb00d7827957 1345 main/binary-arm64/Packages.gz
  1c5580ac370d974d9b07630e319bf974 163 main/binary-arm64/Release
  d41d8cd98f00b204e9800998ecf8427e 0 main/source/Sources
  7029066c27ac6f5ef18d660d5741979a 20 main/source/Sources.gz
  d98f5a9c7aeb10035a4016358d9e9454 164 main/source/Release
 SHA1:
- e778c66c204fda4eaf089ccebe57875b3c3005fa 8495 main/binary-amd64/Packages
- b754e03e2bb07268d524a427172475180c808142 2932 main/binary-amd64/Packages.gz
+ 7deb0a1d168e9627f44040d639d98d5adf523bf5 8234 main/binary-amd64/Packages
+ cc558c35e8c9fe151f8af5af3bc83cc586e8c4f2 2759 main/binary-amd64/Packages.gz
  d03000dff4b7f7a13deb756cbaa63dcc6f4c9536 163 main/binary-amd64/Release
- e10798049e713abcb41af4f9b3e2db7fa667e8fb 3161 main/binary-arm64/Packages
- 441a146caa6833eeb1adc4ffab4b2a6a3e865cf0 1522 main/binary-arm64/Packages.gz
+ 65cac0294767ee9c45a643dbcb1ed2abd85ac987 2900 main/binary-arm64/Packages
+ c4854b37e1838da519b4acd15f52a2179a58df97 1345 main/binary-arm64/Packages.gz
  de30937a3fee2b33aa12c9b40abd0b4a4fef7851 163 main/binary-arm64/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/source/Sources
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/source/Sources.gz
  48f62b752773af3825c9beeb2c53b2b6987c998b 164 main/source/Release
 SHA256:
- f83b62be83ce9cf291e7bb6339cca5ae0bb479d80b7daed3df028716700cc767 8495 main/binary-amd64/Packages
- 8e886ad0c073e721be8b10e7c8ec700db7a23a2c4dc1f70bf7675f29cf99c538 2932 main/binary-amd64/Packages.gz
+ 7f28286a3d57547aec8eb4ed0a7b34a215fb6cba995fa2f479b7c901bb56aa1b 8234 main/binary-amd64/Packages
+ 9afa53fdf91ed0dd7b3275562307185046fa14ae32c32cccc2da558996b96730 2759 main/binary-amd64/Packages.gz
  c562e878dcc6b169a20988934960aedd1dc7602263b1eb0a06f6d0529afc93c4 163 main/binary-amd64/Release
- 50dbc9c5b96005165dba90f9670af6f178d08dc1291001e60b2c3417f784a5ae 3161 main/binary-arm64/Packages
- f54239f6630c8e717d13e6a2fee9274936e81845e8cf6cc8b61667073673020c 1522 main/binary-arm64/Packages.gz
+ 4cdad4efd6430c74f90896a6b5dabeabcd52b1289830ba1835f5fffe3e431734 2900 main/binary-arm64/Packages
+ 65edd05086c7523d7e706eab122ecb2c8edb603614d9158aed63a1c9ed3d3a2f 1345 main/binary-arm64/Packages.gz
  cd4ed3c124eb03db7960e17f1291a2952c99a616c88914db73193c7a341738de 163 main/binary-arm64/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/source/Sources
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/source/Sources.gz
  7deaf2f6137cfa9222bcd65d367d7128929a724eb7fb2e1204725eebc41a6171 164 main/source/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEQ74zMj7dcSYDvubAQorRoLoHirsFAmr5OfkACgkQQorRoLoH
-irvVTg/+K7eimVS9T3tfbUYmeZGdt6y5RGjlijKaDelF/JQibY0dIud1hy15tU5n
-l0e7fAU9ab5Y8QLjB2WNxEQeoEOgwWh+Fhl3A/EcsVxn7NjYnD+lXQJ0KhY81rkZ
-hlqfnW3MCFTstUkxLYbZRo+bbarsZgOFohcABkSlilAC8R80SkiH1VbmoGYUDW+a
-focP1YVhxfUvhLG7Z8vbRe5axmxTwWOWSPS6UdQJD0s2Rgc8w9hpbx4TAn+oBDAr
-8r7TBqCEzuWxdDd8HIFH4oRzoqGabYWRMyOGcaQ3am3SQc6EI1QmrjC40jhwN2sa
-VNwAjCR6Ge3Cbyi0hU4UaHxhMb9ITIcZp8tiQz7qZfNV2p2ithIE27W6jO5J/nh2
-5+vxCJZPZfoiTJy8IkYg8Mr9JTBOvSplC4Iz7h65km34c2zCm21OOFZMWF9o4V2q
-u1zIv246uXbkxBXRsqPnrn9b8MXeERicUa3h0n1hCDpr902wYZ2npQcQvXFJIM8n
-c7wUa4dGhhKVuVTZ3mf2p6cXzU+qBNq2afyNdOhirESka5TtZiq/VwEUf846tnwJ
-g1RkZecLe3iRb0pR3rFSr5SCEL+VkOFT03Ynr9QpUiCF4zaTEkWReGlP22SfO3Ou
-F/zjdM0Xq0SDt4Ico4FReiQCvfx6OhAv0rPx061yuHtTC5w6miA=
-=qkAT
+iQIzBAEBCgAdFiEEQ74zMj7dcSYDvubAQorRoLoHirsFAmsxZbEACgkQQorRoLoH
+irvXCQ//Xc7YYHPqY7hzUOPwjuNvkbEULD6YCMCmpEzPhw5iw2c88ifofQvSKZKt
+rT0KfzOy2Vf0c8YtKTUHLhbpQMGcFEP5tV/oTyla6DHJBBvJSm66vpzl1G+EZwt9
+4hO6BjZeY26kty8VwlGs4Zwu0wk+EeQUCa/CgGGQPAvVqTrapDeFOEwUHtzgs6u+
+QW0RXDhhRoKThOeQonuZCfd1mBpobDHrruRNGHfWdBdjzoKmaaaepysNsW57tkfF
+Gsw/utX6ZiMv4tApljmycbq+AlYWVc1Emo+JbVpW3tq1lfJrADFOf/tSVgPp0sZ1
+Y/OFycyVVJtWI06wfTT0233s6Z4LVVhkZqrEoPUdOBnVnNY1A3o1txDO0StO+wC+
+a1tgWeftJUPXggPwcwqDXzQfMj5ennvW7Yt4z6aFGSHdbeH+F/1N9BhNWEcF9I8r
+ENRN3nN6t8RZomYr1B55rm5GU556WOk569LkINYMlDOsPG+iGO/3zUrquDb0F0J3
+xioQkHQv8+lIMXed+Y+d3erlP9jFbaXmljnj+jG+EEnnGj/5dndTyVQ1ka5lIPbE
+YZbNh+ViryLntPS+UfCjAltQ1oW4dx8F2hyM4wQrdxk9ZN8Jq/99G8yHzDE6NA6l
+kNjCfAxy3MCe3e2wd1ZQvMJoSefHVK3vRcl5MDmLd+a4J/Hn9eg=
+=X+QN
 -----END PGP SIGNATURE-----
